@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة jsonpath_ng للغة APL
 
 استعلام JSONPath. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jsonpath_ng`.
